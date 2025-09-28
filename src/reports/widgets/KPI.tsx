@@ -3,7 +3,7 @@ import React from "react";
 type Props = {
     label: string;
     value: string | number;
-    diff?: number; // +/-
+    diff?: number; 
 };
 
 export default function KPI({ label, value, diff }: Props) {

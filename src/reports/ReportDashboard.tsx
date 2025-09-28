@@ -215,7 +215,7 @@ export default function ReportDashboard() {
                     nameKey="name"
                     outerRadius={110}
                     label={({ name, value }) => (value ? `${value}` : "")}
-                    // TS note: Recharts types are a bit loose here; boolean is fine.
+                    
                     labelLine
                     stroke="rgba(255,255,255,0.25)"
                   >
@@ -245,7 +245,7 @@ export default function ReportDashboard() {
   );
 }
 
-/* ---------- Tiny, reusable empty state ---------- */
+/* ---------- reusable empty state ---------- */
 function EmptyState({ message }: { message: string }) {
   return (
     <div className="flex h-full items-center justify-center">
