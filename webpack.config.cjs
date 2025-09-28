@@ -29,17 +29,17 @@ module.exports = {
         open: false,
     },
     resolve: {
-        extensions: [".ts", ".tsx", ".js", ".jsx"],          // ← keep TS extensions
+        extensions: [".ts", ".tsx", ".js", ".jsx"],          
     },
     module: {
         rules: [
             {
-                test: /\.tsx?$/,                                  // ← compile TS/TSX
+                test: /\.tsx?$/,                                  
                 use: "ts-loader",
                 exclude: /node_modules/,
             },
             {
-                test: /\.jsx?$/,                                  // ← (optional) for any JS files you still have
+                test: /\.jsx?$/,                                  
                 exclude: /node_modules/,
                 use: { loader: "babel-loader" },
             },
@@ -54,7 +54,7 @@ module.exports = {
             name: "reportingApp",
             filename: "remoteEntry.js",
             remotes: {
-                bookingApp: "bookingApp@http://localhost:3002/remoteEntry.js", // or your runtime URL
+                bookingApp: "bookingApp@https://hispter-mfe-booking-app.netlify.app/remoteEntry.js", 
             },
             exposes: {
                 "./ReportDashboard": "./src/reports/ReportDashboard",
